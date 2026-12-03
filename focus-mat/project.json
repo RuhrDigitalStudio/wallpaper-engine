@@ -1,0 +1,3027 @@
+{
+  "contentrating": "Everyone",
+  "description": "[h1]✦ Focus Mat | Seyul[/h1]\nAn animated cutting mat for your desktop. Keep the grid calm and quiet, or let the shader drift through your favorite colors.\n\n[h2]⚡ Quick Start[/h2]\n[list]\n[*] Click [b]Settings[/b] on the wallpaper to open the glass panel.\n[*] Open [b]Surface[/b] to choose a layout and adjust the grid, crosses, and angles.\n[*] Open [b]Colors → Colors & Shader[/b] to choose a palette or build a rotation.\n[*] Open [b]Display → Performance[/b] to set render quality and frame rate.\n[/list]\n\n[h2]🎛️ Three setups to try[/h2]\n[list]\n[*] [b]Quiet Desk[/b] — Use a solid background, keep a faint grid, and hide the text and clock.\n[*] [b]Slow Color Rotation[/b] — Pick a few palettes, drag them into order, and set a long fade between them.\n[*] [b]Light on Resources[/b] — Start with [b]Efficient[/b] render quality and a [b]24 FPS[/b] cap for the shader.\n[/list]\n\n[h2]📐 Surface & text[/h2]\n[list]\n[*] Six layouts with adjustable grid lines, guides, angles, and cross marks.\n[*] Custom center, side, and corner text, with sizing that adapts to longer phrases.\n[*] Optional clock with 12- or 24-hour time and configurable date fields.\n[/list]\n\n[h2]🎨 Colors & rotation[/h2]\n[list]\n[*] 15 presets across three palette families, plus custom shader colors and a solid background.\n[*] Choose which palettes play and drag them into the order you want.\n[*] Set the interval and choose instant switches or gradual fades. The countdown shows when the next palette is due.\n[/list]\n\n[h2]🖥️ Motion & display[/h2]\n[list]\n[*] Adjust shader speed, render quality, and frame rate independently.\n[*] Use [b]Efficient[/b] to lower the internal rendering resolution.\n[*] Optional OLED pixel shifting gently moves static artwork. The shader respects the system's reduced-motion preference.\n[/list]\n\n[h2]✨ What's new[/h2]\n[list]\n[*] Every settings page includes a short explanation in the selected language.\n[*] Automatic language detection and updated translations for the settings captions.\n[*] The GitHub address can be copied directly from the settings panel.\n[/list]\n\n[h2]❔ Good to know[/h2]\n[b]Why is the frame rate lower than I selected?[/b]\nWallpaper Engine's global FPS limit still applies. To control the frame rate from the wallpaper, set [b]Animation frame rate[/b] to [b]Use wallpaper setting[/b] in Wallpaper Engine's properties.\n\n[b]Where do I edit my own text?[/b]\nOpen [b]Texts[/b] and choose Center, Side, or Corner. The available fields depend on the layout.\n\n[b]Can I exclude palettes from the rotation?[/b]\nYes. In [b]Colors[/b], open [b]Playlist[/b] to select the palettes you want and drag them into order.\n\n[url=https://github.com/RuhrDigitalStudio]RuhrDigitalStudio on GitHub[/url]",
+  "file": "index.html",
+  "general": {
+    "localization": {
+      "en-us": {
+        "ui_background": "Background Type",
+        "ui_background_image": "Image",
+        "ui_background_tittle": "Custom background",
+        "ui_background_video": "Video",
+        "ui_custom_image": "Image",
+        "ui_custom_video": "Video<br><small><font color=\"#808080\">.webm .ogg .ogv</font></small>",
+        "ui_max_screen_fps": "Maximum screen frame rate",
+        "ui_max_screen_fps_120": "120 FPS",
+        "ui_max_screen_fps_30": "30 FPS",
+        "ui_max_screen_fps_60": "60 FPS",
+        "ui_max_screen_fps_auto": "Follow Wallpaper Engine",
+        "ui_performance_tittle": "PERFORMANCE",
+        "ui_use_custom_background": "Use custom background",
+        "ui_cmp_language_local": "Use wallpaper menu",
+        "ui_cmp_language_auto": "Automatic (Windows)",
+        "ui_cmp_language_ar-sa": "العربية",
+        "ui_cmp_language_be-by": "Беларуская",
+        "ui_cmp_language_bg-bg": "Български",
+        "ui_cmp_language_cs-cz": "Čeština",
+        "ui_cmp_language_da-dk": "Dansk",
+        "ui_cmp_language_de-de": "Deutsch",
+        "ui_cmp_language_el-gr": "Ελληνικά",
+        "ui_cmp_language_en-us": "English",
+        "ui_cmp_language_es-es": "Español",
+        "ui_cmp_language_eu-es": "Euskara",
+        "ui_cmp_language_fa-ir": "فارسی",
+        "ui_cmp_language_fi-fi": "Suomi",
+        "ui_cmp_language_fr-fr": "Français",
+        "ui_cmp_language_he-il": "עברית",
+        "ui_cmp_language_hi-in": "हिन्दी",
+        "ui_cmp_language_hu-hu": "Magyar",
+        "ui_cmp_language_id-id": "Bahasa Indonesia",
+        "ui_cmp_language_it-it": "Italiano",
+        "ui_cmp_language_ja-jp": "日本語",
+        "ui_cmp_language_ko-kr": "한국어",
+        "ui_cmp_language_lt-lt": "Lietuvių",
+        "ui_cmp_language_nb-no": "Norsk bokmål",
+        "ui_cmp_language_nl-nl": "Nederlands",
+        "ui_cmp_language_pl-pl": "Polski",
+        "ui_cmp_language_pt-br": "Português (Brasil)",
+        "ui_cmp_language_pt-pt": "Português (Portugal)",
+        "ui_cmp_language_ro-ro": "Română",
+        "ui_cmp_language_ru-ru": "Русский",
+        "ui_cmp_language_sk-sk": "Slovenčina",
+        "ui_cmp_language_sl-si": "Slovenščina",
+        "ui_cmp_language_sv-se": "Svenska",
+        "ui_cmp_language_th-th": "ไทย",
+        "ui_cmp_language_tr-tr": "Türkçe",
+        "ui_cmp_language_uk-ua": "Українська",
+        "ui_cmp_language_vi-vn": "Tiếng Việt",
+        "ui_cmp_language_zh-chs": "简体中文",
+        "ui_cmp_language_zh-cht": "繁體中文",
+        "ui_cmp_language": "Wallpaper language",
+        "ui_cmp_format_local": "Use wallpaper menu",
+        "ui_cmp_format_auto": "Automatic (Windows)",
+        "ui_cmp_format_12": "12 h",
+        "ui_cmp_format_24": "24 h",
+        "ui_cmp_format": "Time format",
+        "ui_cmp_clockmode_local": "Use wallpaper menu",
+        "ui_cmp_clockmode_off": "Off",
+        "ui_cmp_clockmode_hover": "On hover / click",
+        "ui_cmp_clockmode_always": "Always",
+        "ui_cmp_clockmode": "Clock visibility",
+        "ui_cmp_ampm_local": "Use wallpaper menu",
+        "ui_cmp_ampm_on": "On",
+        "ui_cmp_ampm_off": "Off",
+        "ui_cmp_ampm": "AM/PM in 12-hour mode",
+        "ui_cmp_date_local": "Use wallpaper menu",
+        "ui_cmp_date_on": "On",
+        "ui_cmp_date_off": "Off",
+        "ui_cmp_date": "Show date",
+        "ui_cmp_phrase_local": "Use wallpaper menu",
+        "ui_cmp_phrase_stay": "Stay focused.",
+        "ui_cmp_phrase_create": "Make what you wish existed.",
+        "ui_cmp_phrase_busy": "Focus on what matters.",
+        "ui_cmp_phrase_get": "Get things done.",
+        "ui_cmp_phrase_good": "Good things take time.",
+        "ui_cmp_phrase": "Center text",
+        "ui_cmp_palette_local": "Use wallpaper menu",
+        "ui_cmp_palette_universo": "Universe",
+        "ui_cmp_palette_esmeralda": "Emerald",
+        "ui_cmp_palette_oceano": "Ocean",
+        "ui_cmp_palette_atardecer": "Sunset",
+        "ui_cmp_palette_medianoche": "Midnight",
+        "ui_cmp_palette_aurora": "Aurora",
+        "ui_cmp_palette_lavender": "Lavender",
+        "ui_cmp_palette_graphite": "Graphite",
+        "ui_cmp_palette_copper": "Copper",
+        "ui_cmp_palette_rose": "Rose Quartz",
+        "ui_cmp_palette_forest": "Pine Forest",
+        "ui_cmp_palette_glacier": "Glacier",
+        "ui_cmp_palette_plum": "Plum",
+        "ui_cmp_palette_amber": "Amber",
+        "ui_cmp_palette_ink": "Blue Ink",
+        "ui_cmp_palette_petrol": "Petrol",
+        "ui_cmp_palette_crimson": "Crimson",
+        "ui_cmp_palette_custom": "Custom shader",
+        "ui_cmp_palette_solido": "Solid",
+        "ui_cmp_palette": "Palette",
+        "ui_cmp_mat_local": "Use wallpaper menu",
+        "ui_cmp_mat_classic": "Classic",
+        "ui_cmp_mat_m1": "Mat A",
+        "ui_cmp_mat_m2": "Mat B",
+        "ui_cmp_mat_m3": "Cross",
+        "ui_cmp_mat": "Mat layout",
+        "ui_cmp_ratio_local": "Use wallpaper menu",
+        "ui_cmp_ratio_auto": "Automatic",
+        "ui_cmp_ratio_16:9": "16:9",
+        "ui_cmp_ratio_21:9": "21:9",
+        "ui_cmp_ratio_32:9": "32:9",
+        "ui_cmp_ratio_9:16": "9:16",
+        "ui_cmp_ratio": "Aspect ratio",
+        "ui_cmp_oled_local": "Use wallpaper menu",
+        "ui_cmp_oled_on": "On",
+        "ui_cmp_oled_off": "Off",
+        "ui_cmp_oled": "OLED pixel shift",
+        "ui_cmp_shift_local": "Use wallpaper menu",
+        "ui_cmp_shift_2": "2 px",
+        "ui_cmp_shift_4": "4 px",
+        "ui_cmp_shift_6": "6 px",
+        "ui_cmp_shift_8": "8 px",
+        "ui_cmp_shift": "Shift distance",
+        "ui_cmp_interval_local": "Use wallpaper menu",
+        "ui_cmp_interval_1": "1 min",
+        "ui_cmp_interval_2": "2 min",
+        "ui_cmp_interval_3": "3 min",
+        "ui_cmp_interval_5": "5 min",
+        "ui_cmp_interval_10": "10 min",
+        "ui_cmp_interval": "Shift interval",
+        "ui_cmp_menus": "Show menu controls",
+        "ui_cmp_position_local": "Use wallpaper menu",
+        "ui_cmp_position_tl": "Top left",
+        "ui_cmp_position_tc": "Top center",
+        "ui_cmp_position_tr": "Top right",
+        "ui_cmp_position_bl": "Bottom left",
+        "ui_cmp_position_bc": "Bottom center",
+        "ui_cmp_position_br": "Bottom right",
+        "ui_cmp_position": "Menu position",
+        "ui_cmp_skin_local": "Use wallpaper menu",
+        "ui_cmp_skin_glass": "Glass",
+        "ui_cmp_skin_light": "Light",
+        "ui_cmp_skin_dark": "Dark",
+        "ui_cmp_skin": "Menu style",
+        "ui_cmp_hide_local": "Use wallpaper menu",
+        "ui_cmp_hide_on": "On",
+        "ui_cmp_hide_off": "Off",
+        "ui_cmp_hide": "Hide menus automatically",
+        "ui_cmp_intro_local": "Use wallpaper menu",
+        "ui_cmp_intro_on": "On",
+        "ui_cmp_intro_off": "Off",
+        "ui_cmp_intro": "Show menus at startup",
+        "ui_cmp_delay_local": "Use wallpaper menu",
+        "ui_cmp_delay_1": "1 s",
+        "ui_cmp_delay_2": "2 s",
+        "ui_cmp_delay_3": "3 s",
+        "ui_cmp_delay_4": "4 s",
+        "ui_cmp_delay_5": "5 s",
+        "ui_cmp_delay_6": "6 s",
+        "ui_cmp_delay_7": "7 s",
+        "ui_cmp_delay_8": "8 s",
+        "ui_cmp_delay_9": "9 s",
+        "ui_cmp_delay_10": "10 s",
+        "ui_cmp_delay_11": "11 s",
+        "ui_cmp_delay_12": "12 s",
+        "ui_cmp_delay_13": "13 s",
+        "ui_cmp_delay_14": "14 s",
+        "ui_cmp_delay_15": "15 s",
+        "ui_cmp_delay_20": "20 s",
+        "ui_cmp_delay_25": "25 s",
+        "ui_cmp_delay_30": "30 s",
+        "ui_cmp_delay": "Hide delay",
+        "ui_cmp_clockdetails": "Show clock and date controls",
+        "ui_cmp_clockstyle_local": "Use wallpaper menu",
+        "ui_cmp_clockstyle_digital": "Digital",
+        "ui_cmp_clockstyle_words": "Words (English and Spanish)",
+        "ui_cmp_clockstyle": "Clock style",
+        "ui_cmp_hrs_local": "Use wallpaper menu",
+        "ui_cmp_hrs_on": "On",
+        "ui_cmp_hrs_off": "Off",
+        "ui_cmp_hrs": "Hours",
+        "ui_cmp_min_local": "Use wallpaper menu",
+        "ui_cmp_min_on": "On",
+        "ui_cmp_min_off": "Off",
+        "ui_cmp_min": "Minutes",
+        "ui_cmp_sec_local": "Use wallpaper menu",
+        "ui_cmp_sec_on": "On",
+        "ui_cmp_sec_off": "Off",
+        "ui_cmp_sec": "Seconds",
+        "ui_cmp_ms_local": "Use wallpaper menu",
+        "ui_cmp_ms_on": "On",
+        "ui_cmp_ms_off": "Off",
+        "ui_cmp_ms": "Milliseconds",
+        "ui_cmp_per_local": "Use wallpaper menu",
+        "ui_cmp_per_on": "On",
+        "ui_cmp_per_off": "Off",
+        "ui_cmp_per": "Show time of day in word clock",
+        "ui_cmp_dow_local": "Use wallpaper menu",
+        "ui_cmp_dow_on": "On",
+        "ui_cmp_dow_off": "Off",
+        "ui_cmp_dow": "Weekday",
+        "ui_cmp_dabbr_local": "Use wallpaper menu",
+        "ui_cmp_dabbr_on": "On",
+        "ui_cmp_dabbr_off": "Off",
+        "ui_cmp_dabbr": "Abbreviate weekday",
+        "ui_cmp_dnum_local": "Use wallpaper menu",
+        "ui_cmp_dnum_on": "On",
+        "ui_cmp_dnum_off": "Off",
+        "ui_cmp_dnum": "Day of month",
+        "ui_cmp_mon_local": "Use wallpaper menu",
+        "ui_cmp_mon_on": "On",
+        "ui_cmp_mon_off": "Off",
+        "ui_cmp_mon": "Month",
+        "ui_cmp_mabbr_local": "Use wallpaper menu",
+        "ui_cmp_mabbr_on": "On",
+        "ui_cmp_mabbr_off": "Off",
+        "ui_cmp_mabbr": "Abbreviate month",
+        "ui_cmp_year_local": "Use wallpaper menu",
+        "ui_cmp_year_on": "On",
+        "ui_cmp_year_off": "Off",
+        "ui_cmp_year": "Year",
+        "ui_cmp_yabbr_local": "Use wallpaper menu",
+        "ui_cmp_yabbr_on": "On",
+        "ui_cmp_yabbr_off": "Off",
+        "ui_cmp_yabbr": "Two-digit year",
+        "ui_cmp_clockappearance": "Use app controls for clock and date appearance",
+        "ui_cmp_clock_op": "Clock opacity (%)",
+        "ui_cmp_clock_sz": "Clock size (%)",
+        "ui_cmp_clock_dop": "Date opacity (%)",
+        "ui_cmp_clock_dsz": "Date size (%)",
+        "ui_cmp_clock_col": "Clock color",
+        "ui_cmp_clock_dcol": "Date color",
+        "ui_cmp_customcolors": "Use app controls for custom palette colors",
+        "ui_cmp_color1": "Shader color 1",
+        "ui_cmp_color2": "Shader color 2",
+        "ui_cmp_color3": "Shader color 3",
+        "ui_cmp_solidcolor": "Solid background color",
+        "ui_cmp_effects": "Use app controls for effects",
+        "ui_cmp_speed": "Motion speed (%)",
+        "ui_cmp_strength": "Wave strength (%)",
+        "ui_cmp_freq": "Shader pattern density (%)",
+        "ui_cmp_bright": "Brightness (%)",
+        "ui_cmp_blur": "Blur (px)",
+        "ui_cmp_dark": "Darkening (%)",
+        "ui_cmp_noiseamt": "Grain density (%)",
+        "ui_cmp_noiseop": "Grain opacity (%)",
+        "ui_cmp_matdetail": "Use app controls for mat details",
+        "ui_cmp_mat_grid_on_local": "Use wallpaper menu",
+        "ui_cmp_mat_grid_on_on": "On",
+        "ui_cmp_mat_grid_on_off": "Off",
+        "ui_cmp_mat_grid_on": "Grid",
+        "ui_cmp_mat_grid_op": "Grid opacity (%)",
+        "ui_cmp_mat_grid_col": "Grid color",
+        "ui_cmp_mat_major_on_local": "Use wallpaper menu",
+        "ui_cmp_mat_major_on_on": "On",
+        "ui_cmp_mat_major_on_off": "Off",
+        "ui_cmp_mat_major_on": "Major grid",
+        "ui_cmp_mat_major_op": "Major grid opacity (%)",
+        "ui_cmp_mat_major_col": "Major grid color",
+        "ui_cmp_mat_cross_on_local": "Use wallpaper menu",
+        "ui_cmp_mat_cross_on_on": "On",
+        "ui_cmp_mat_cross_on_off": "Off",
+        "ui_cmp_mat_cross_on": "Cross marks",
+        "ui_cmp_mat_cross_op": "Cross marks opacity (%)",
+        "ui_cmp_mat_cross_col": "Cross marks color",
+        "ui_cmp_mat_nums_on_local": "Use wallpaper menu",
+        "ui_cmp_mat_nums_on_on": "On",
+        "ui_cmp_mat_nums_on_off": "Off",
+        "ui_cmp_mat_nums_on": "Edge numbers",
+        "ui_cmp_mat_nums_op": "Edge numbers opacity (%)",
+        "ui_cmp_mat_nums_col": "Edge numbers color",
+        "ui_cmp_mat_ruler_on_local": "Use wallpaper menu",
+        "ui_cmp_mat_ruler_on_on": "On",
+        "ui_cmp_mat_ruler_on_off": "Off",
+        "ui_cmp_mat_ruler_on": "Ruler",
+        "ui_cmp_mat_ruler_op": "Ruler opacity (%)",
+        "ui_cmp_mat_ruler_col": "Ruler color",
+        "ui_cmp_mat_arc1_on_local": "Use wallpaper menu",
+        "ui_cmp_mat_arc1_on_on": "On",
+        "ui_cmp_mat_arc1_on_off": "Off",
+        "ui_cmp_mat_arc1_on": "Inner circle",
+        "ui_cmp_mat_arc1_op": "Inner circle opacity (%)",
+        "ui_cmp_mat_arc1_col": "Inner circle color",
+        "ui_cmp_mat_arc2_on_local": "Use wallpaper menu",
+        "ui_cmp_mat_arc2_on_on": "On",
+        "ui_cmp_mat_arc2_on_off": "Off",
+        "ui_cmp_mat_arc2_on": "Outer circle",
+        "ui_cmp_mat_arc2_op": "Outer circle opacity (%)",
+        "ui_cmp_mat_arc2_col": "Outer circle color",
+        "ui_cmp_mat_t1_on_local": "Use wallpaper menu",
+        "ui_cmp_mat_t1_on_on": "On",
+        "ui_cmp_mat_t1_on_off": "Off",
+        "ui_cmp_mat_t1_on": "Center text",
+        "ui_cmp_mat_t1_op": "Center text opacity (%)",
+        "ui_cmp_mat_t1_col": "Center text color",
+        "ui_cmp_mat_t2_on_local": "Use wallpaper menu",
+        "ui_cmp_mat_t2_on_on": "On",
+        "ui_cmp_mat_t2_on_off": "Off",
+        "ui_cmp_mat_t2_on": "Side text",
+        "ui_cmp_mat_t2_op": "Side text opacity (%)",
+        "ui_cmp_mat_t2_col": "Side text color",
+        "ui_cmp_mat_t3_on_local": "Use wallpaper menu",
+        "ui_cmp_mat_t3_on_on": "On",
+        "ui_cmp_mat_t3_on_off": "Off",
+        "ui_cmp_mat_t3_on": "Corner text",
+        "ui_cmp_mat_t3_op": "Corner text opacity (%)",
+        "ui_cmp_mat_t3_col": "Corner text color",
+        "ui_cmp_mat_t1_sz": "Center text size (%)",
+        "ui_cmp_mat_t2_sz": "Side text size (%)",
+        "ui_cmp_mat_t3_sz": "Corner text size (%)",
+        "ui_cmp_mat_lines_col": "Angle line color",
+        "ui_cmp_mat_labels_col": "Angle label color",
+        "ui_cmp_mat_labels_op": "Angle label opacity (%)",
+        "ui_cmp_mat_ln15_local": "Use wallpaper menu",
+        "ui_cmp_mat_ln15_on": "On",
+        "ui_cmp_mat_ln15_off": "Off",
+        "ui_cmp_mat_ln15": "15° line",
+        "ui_cmp_mat_lb15_local": "Use wallpaper menu",
+        "ui_cmp_mat_lb15_on": "On",
+        "ui_cmp_mat_lb15_off": "Off",
+        "ui_cmp_mat_lb15": "15° label",
+        "ui_cmp_mat_lo15": "15° line opacity (%)",
+        "ui_cmp_mat_ln30_local": "Use wallpaper menu",
+        "ui_cmp_mat_ln30_on": "On",
+        "ui_cmp_mat_ln30_off": "Off",
+        "ui_cmp_mat_ln30": "30° line",
+        "ui_cmp_mat_lb30_local": "Use wallpaper menu",
+        "ui_cmp_mat_lb30_on": "On",
+        "ui_cmp_mat_lb30_off": "Off",
+        "ui_cmp_mat_lb30": "30° label",
+        "ui_cmp_mat_lo30": "30° line opacity (%)",
+        "ui_cmp_mat_ln45_local": "Use wallpaper menu",
+        "ui_cmp_mat_ln45_on": "On",
+        "ui_cmp_mat_ln45_off": "Off",
+        "ui_cmp_mat_ln45": "45° line",
+        "ui_cmp_mat_lb45_local": "Use wallpaper menu",
+        "ui_cmp_mat_lb45_on": "On",
+        "ui_cmp_mat_lb45_off": "Off",
+        "ui_cmp_mat_lb45": "45° label",
+        "ui_cmp_mat_lo45": "45° line opacity (%)",
+        "ui_cmp_mat_ln60_local": "Use wallpaper menu",
+        "ui_cmp_mat_ln60_on": "On",
+        "ui_cmp_mat_ln60_off": "Off",
+        "ui_cmp_mat_ln60": "60° line",
+        "ui_cmp_mat_lb60_local": "Use wallpaper menu",
+        "ui_cmp_mat_lb60_on": "On",
+        "ui_cmp_mat_lb60_off": "Off",
+        "ui_cmp_mat_lb60": "60° label",
+        "ui_cmp_mat_lo60": "60° line opacity (%)",
+        "ui_cmp_mat_ln75_local": "Use wallpaper menu",
+        "ui_cmp_mat_ln75_on": "On",
+        "ui_cmp_mat_ln75_off": "Off",
+        "ui_cmp_mat_ln75": "75° line",
+        "ui_cmp_mat_lb75_local": "Use wallpaper menu",
+        "ui_cmp_mat_lb75_on": "On",
+        "ui_cmp_mat_lb75_off": "Off",
+        "ui_cmp_mat_lb75": "75° label",
+        "ui_cmp_mat_lo75": "75° line opacity (%)",
+        "ui_cmp_corner_local": "Use wallpaper menu",
+        "ui_cmp_corner_create": "Make what you wish existed.",
+        "ui_cmp_corner_busy": "Focus on what matters.",
+        "ui_cmp_corner": "Corner text variant",
+        "ui_cmp_cycle": "Shader palette cycle",
+        "ui_cmp_cycle_local": "Use wallpaper menu",
+        "ui_cmp_cycle_fixed": "Fixed palette",
+        "ui_cmp_cycle_step": "Switch at interval",
+        "ui_cmp_cycle_blend": "Slow transition",
+        "ui_cmp_cycle_minutes": "Duration per palette",
+        "ui_cmp_cycle_minutes_local": "Use wallpaper menu",
+        "ui_cmp_cycle_minutes_1": "1 min",
+        "ui_cmp_cycle_minutes_2": "2 min",
+        "ui_cmp_cycle_minutes_5": "5 min",
+        "ui_cmp_cycle_minutes_10": "10 min",
+        "ui_cmp_cycle_minutes_15": "15 min",
+        "ui_cmp_cycle_minutes_30": "30 min",
+        "ui_cmp_cycle_minutes_45": "45 min",
+        "ui_cmp_cycle_minutes_60": "1 h",
+        "ui_cmp_cycle_minutes_90": "1 h 30 min",
+        "ui_cmp_cycle_minutes_120": "2 h",
+        "ui_cmp_cycle_minutes_180": "3 h",
+        "ui_cmp_cycle_minutes_240": "4 h",
+        "ui_cmp_cycle_minutes_360": "6 h",
+        "ui_cmp_cycle_minutes_480": "8 h",
+        "ui_cmp_mat_m4": "Diagonal mat",
+        "ui_cmp_mat_m5": "Target mat",
+        "ui_cmp_clockmode_click": "Click only",
+        "ui_cmp_crossdetails": "Use app controls for crosses",
+        "ui_cmp_crossshape": "Cross shape",
+        "ui_cmp_crossshape_local": "Use wallpaper menu",
+        "ui_cmp_crossshape_plus": "Plus crosses",
+        "ui_cmp_crossshape_diagonal": "Diagonal crosses",
+        "ui_cmp_crossshape_target": "Target crosses",
+        "ui_cmp_crosssize": "Cross size",
+        "ui_cmp_crosssize_local": "Use wallpaper menu",
+        "ui_cmp_crosssize_2": "2",
+        "ui_cmp_crosssize_3.5": "3.5",
+        "ui_cmp_crosssize_5": "5",
+        "ui_cmp_crosssize_6.5": "6.5",
+        "ui_cmp_crosssize_8": "8",
+        "ui_cmp_crosssize_9": "9",
+        "ui_cmp_crosssize_11": "11",
+        "ui_cmp_crosssize_13": "13",
+        "ui_cmp_crosssize_16": "16",
+        "ui_cmp_crossgap": "Spacing in grid cells",
+        "ui_cmp_crossgap_local": "Use wallpaper menu",
+        "ui_cmp_crossgap_1": "1",
+        "ui_cmp_crossgap_2": "2",
+        "ui_cmp_crossgap_3": "3",
+        "ui_cmp_crossgap_4": "4",
+        "ui_cmp_crossgap_5": "5",
+        "ui_cmp_crossgap_6": "6",
+        "ui_cmp_crossweight": "Cross line thickness",
+        "ui_cmp_crossweight_local": "Use wallpaper menu",
+        "ui_cmp_crossweight_0.5": "0.5",
+        "ui_cmp_crossweight_1": "1",
+        "ui_cmp_crossweight_1.2": "1.2",
+        "ui_cmp_crossweight_1.5": "1.5",
+        "ui_cmp_crossweight_2": "2",
+        "ui_cmp_crossweight_2.2": "2.2",
+        "ui_cmp_crossweight_3": "3",
+        "ui_cmp_crossweight_4": "4",
+        "ui_cmp_cycle_scope": "Palettes to rotate through",
+        "ui_cmp_cycle_scope_local": "Use wallpaper menu",
+        "ui_cmp_cycle_scope_all": "All presets",
+        "ui_cmp_cycle_scope_selected": "Follow selected family",
+        "ui_cmp_cycle_scope_original": "Original",
+        "ui_cmp_cycle_scope_cool": "Cool",
+        "ui_cmp_cycle_scope_warm": "Warm",
+        "ui_cmp_palette_sandstone": "Sandstone",
+        "ui_cmp_palette_sage": "Sage",
+        "ui_cmp_palette_smokeviolet": "Smoky Violet",
+        "ui_cmp_cycle_scope_muted": "Muted palettes",
+        "ui_cmp_customtexts": "Use custom text from the app",
+        "ui_cmp_textslot_t1_custom": "Center text (100 characters)",
+        "ui_cmp_textslot_t2_custom1": "Side text, line 1 (70 characters)",
+        "ui_cmp_textslot_t2_custom2": "Side text, line 2 (70 characters)",
+        "ui_cmp_textslot_t3_custom1": "Corner text, line 1 (90 characters)",
+        "ui_cmp_textslot_t3_custom2": "Corner text, line 2 (90 characters)",
+        "ui_cmp_cycle_scope_custom": "My playlist",
+        "ui_cmp_cycle_order": "Playlist (palette names separated by commas)",
+        "ui_max_screen_fps_15": "15 FPS",
+        "ui_max_screen_fps_25": "25 FPS",
+        "ui_cmp_performance": "Render quality",
+        "ui_cmp_performance_local": "Use wallpaper menu",
+        "ui_cmp_performance_balanced": "Balanced",
+        "ui_cmp_performance_eco": "Efficient",
+        "ui_cmp_performance_detail": "Original lighting",
+        "ui_cmp_cycle_curve": "Fade curve",
+        "ui_cmp_cycle_curve_local": "Use wallpaper setting",
+        "ui_cmp_cycle_curve_smooth": "Smooth",
+        "ui_cmp_cycle_curve_linear": "Linear",
+        "ui_cmp_cycle_curve_ease-in": "Slow start",
+        "ui_cmp_cycle_curve_ease-out": "Slow finish",
+        "ui_cmp_framerate": "Animation frame rate",
+        "ui_cmp_framerate_local": "Use wallpaper setting",
+        "ui_cmp_framerate_auto": "Automatic",
+        "ui_cmp_framerate_12": "12 FPS",
+        "ui_cmp_framerate_18": "18 FPS",
+        "ui_cmp_framerate_24": "24 FPS",
+        "ui_cmp_framerate_30": "30 FPS",
+        "ui_cmp_framerate_45": "45 FPS",
+        "ui_cmp_framerate_60": "60 FPS"
+      }
+    },
+    "properties": {
+      "background": {
+        "condition": "h4background.value == true && usecustombg.value == true",
+        "index": 0,
+        "options": [
+          {
+            "label": "ui_background_image",
+            "value": "0"
+          },
+          {
+            "label": "ui_background_video",
+            "value": "1"
+          }
+        ],
+        "order": 0,
+        "text": "ui_background",
+        "type": "combo",
+        "value": "0"
+      },
+      "customimage": {
+        "condition": "h4background.value == true && usecustombg.value == true && background.value == \"0\"",
+        "index": 1,
+        "order": 1,
+        "text": "ui_editor_properties_texture",
+        "type": "file",
+        "value": ""
+      },
+      "customvideo": {
+        "condition": "h4background.value == true && usecustombg.value == true && background.value == \"1\"",
+        "fileType": "video",
+        "index": 2,
+        "order": 2,
+        "text": "ui_editor_properties_texture",
+        "type": "file",
+        "value": ""
+      },
+      "h4background": {
+        "index": 3,
+        "order": 3,
+        "text": "ui_background_tittle",
+        "type": "bool",
+        "value": false
+      },
+      "h4performance": {
+        "index": 4,
+        "order": 4,
+        "text": "ui_performance_tittle",
+        "type": "bool",
+        "value": false
+      },
+      "maxscreenfps": {
+        "condition": "h4performance.value == true",
+        "index": 5,
+        "options": [
+          {
+            "label": "ui_max_screen_fps_auto",
+            "value": "0"
+          },
+          {
+            "value": "15",
+            "label": "ui_max_screen_fps_15"
+          },
+          {
+            "value": "25",
+            "label": "ui_max_screen_fps_25"
+          },
+          {
+            "label": "ui_max_screen_fps_30",
+            "value": "30"
+          },
+          {
+            "label": "ui_max_screen_fps_60",
+            "value": "60"
+          },
+          {
+            "label": "ui_max_screen_fps_120",
+            "value": "120"
+          }
+        ],
+        "order": 5,
+        "text": "ui_max_screen_fps",
+        "type": "combo",
+        "value": "0"
+      },
+      "schemecolor": {
+        "order": 6,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0 0 0",
+        "index": 6
+      },
+      "usecustombg": {
+        "condition": "h4background.value == true",
+        "index": 7,
+        "order": 7,
+        "text": "ui_use_custom_background",
+        "type": "bool",
+        "value": false
+      },
+      "personal_language": {
+        "text": "ui_cmp_language",
+        "index": 8,
+        "order": 8,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_language_local"
+          },
+          {
+            "value": "auto",
+            "label": "ui_cmp_language_auto"
+          },
+          {
+            "value": "ar-sa",
+            "label": "ui_cmp_language_ar-sa"
+          },
+          {
+            "value": "be-by",
+            "label": "ui_cmp_language_be-by"
+          },
+          {
+            "value": "bg-bg",
+            "label": "ui_cmp_language_bg-bg"
+          },
+          {
+            "value": "cs-cz",
+            "label": "ui_cmp_language_cs-cz"
+          },
+          {
+            "value": "da-dk",
+            "label": "ui_cmp_language_da-dk"
+          },
+          {
+            "value": "de-de",
+            "label": "ui_cmp_language_de-de"
+          },
+          {
+            "value": "el-gr",
+            "label": "ui_cmp_language_el-gr"
+          },
+          {
+            "value": "en-us",
+            "label": "ui_cmp_language_en-us"
+          },
+          {
+            "value": "es-es",
+            "label": "ui_cmp_language_es-es"
+          },
+          {
+            "value": "eu-es",
+            "label": "ui_cmp_language_eu-es"
+          },
+          {
+            "value": "fa-ir",
+            "label": "ui_cmp_language_fa-ir"
+          },
+          {
+            "value": "fi-fi",
+            "label": "ui_cmp_language_fi-fi"
+          },
+          {
+            "value": "fr-fr",
+            "label": "ui_cmp_language_fr-fr"
+          },
+          {
+            "value": "he-il",
+            "label": "ui_cmp_language_he-il"
+          },
+          {
+            "value": "hi-in",
+            "label": "ui_cmp_language_hi-in"
+          },
+          {
+            "value": "hu-hu",
+            "label": "ui_cmp_language_hu-hu"
+          },
+          {
+            "value": "id-id",
+            "label": "ui_cmp_language_id-id"
+          },
+          {
+            "value": "it-it",
+            "label": "ui_cmp_language_it-it"
+          },
+          {
+            "value": "ja-jp",
+            "label": "ui_cmp_language_ja-jp"
+          },
+          {
+            "value": "ko-kr",
+            "label": "ui_cmp_language_ko-kr"
+          },
+          {
+            "value": "lt-lt",
+            "label": "ui_cmp_language_lt-lt"
+          },
+          {
+            "value": "nb-no",
+            "label": "ui_cmp_language_nb-no"
+          },
+          {
+            "value": "nl-nl",
+            "label": "ui_cmp_language_nl-nl"
+          },
+          {
+            "value": "pl-pl",
+            "label": "ui_cmp_language_pl-pl"
+          },
+          {
+            "value": "pt-br",
+            "label": "ui_cmp_language_pt-br"
+          },
+          {
+            "value": "pt-pt",
+            "label": "ui_cmp_language_pt-pt"
+          },
+          {
+            "value": "ro-ro",
+            "label": "ui_cmp_language_ro-ro"
+          },
+          {
+            "value": "ru-ru",
+            "label": "ui_cmp_language_ru-ru"
+          },
+          {
+            "value": "sk-sk",
+            "label": "ui_cmp_language_sk-sk"
+          },
+          {
+            "value": "sl-si",
+            "label": "ui_cmp_language_sl-si"
+          },
+          {
+            "value": "sv-se",
+            "label": "ui_cmp_language_sv-se"
+          },
+          {
+            "value": "th-th",
+            "label": "ui_cmp_language_th-th"
+          },
+          {
+            "value": "tr-tr",
+            "label": "ui_cmp_language_tr-tr"
+          },
+          {
+            "value": "uk-ua",
+            "label": "ui_cmp_language_uk-ua"
+          },
+          {
+            "value": "vi-vn",
+            "label": "ui_cmp_language_vi-vn"
+          },
+          {
+            "value": "zh-chs",
+            "label": "ui_cmp_language_zh-chs"
+          },
+          {
+            "value": "zh-cht",
+            "label": "ui_cmp_language_zh-cht"
+          }
+        ]
+      },
+      "personal_format": {
+        "text": "ui_cmp_format",
+        "index": 9,
+        "order": 9,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_format_local"
+          },
+          {
+            "value": "auto",
+            "label": "ui_cmp_format_auto"
+          },
+          {
+            "value": "12",
+            "label": "ui_cmp_format_12"
+          },
+          {
+            "value": "24",
+            "label": "ui_cmp_format_24"
+          }
+        ]
+      },
+      "personal_clockmode": {
+        "text": "ui_cmp_clockmode",
+        "index": 10,
+        "order": 10,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_clockmode_local"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_clockmode_off"
+          },
+          {
+            "value": "hover",
+            "label": "ui_cmp_clockmode_hover"
+          },
+          {
+            "value": "click",
+            "label": "ui_cmp_clockmode_click"
+          },
+          {
+            "value": "always",
+            "label": "ui_cmp_clockmode_always"
+          }
+        ]
+      },
+      "personal_ampm": {
+        "text": "ui_cmp_ampm",
+        "index": 11,
+        "order": 11,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_ampm_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_ampm_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_ampm_off"
+          }
+        ]
+      },
+      "personal_date": {
+        "text": "ui_cmp_date",
+        "index": 12,
+        "order": 12,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_date_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_date_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_date_off"
+          }
+        ]
+      },
+      "personal_phrase": {
+        "text": "ui_cmp_phrase",
+        "index": 13,
+        "order": 13,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_phrase_local"
+          },
+          {
+            "value": "stay",
+            "label": "ui_cmp_phrase_stay"
+          },
+          {
+            "value": "create",
+            "label": "ui_cmp_phrase_create"
+          },
+          {
+            "value": "busy",
+            "label": "ui_cmp_phrase_busy"
+          },
+          {
+            "value": "get",
+            "label": "ui_cmp_phrase_get"
+          },
+          {
+            "value": "good",
+            "label": "ui_cmp_phrase_good"
+          }
+        ]
+      },
+      "personal_customtexts": {
+        "text": "ui_cmp_customtexts",
+        "type": "bool",
+        "value": false,
+        "index": 14,
+        "order": 14
+      },
+      "personal_textslot_t1_custom": {
+        "text": "ui_cmp_textslot_t1_custom",
+        "type": "textinput",
+        "value": "",
+        "condition": "personal_customtexts.value == true",
+        "index": 15,
+        "order": 15
+      },
+      "personal_textslot_t2_custom1": {
+        "text": "ui_cmp_textslot_t2_custom1",
+        "type": "textinput",
+        "value": "",
+        "condition": "personal_customtexts.value == true",
+        "index": 16,
+        "order": 16
+      },
+      "personal_textslot_t2_custom2": {
+        "text": "ui_cmp_textslot_t2_custom2",
+        "type": "textinput",
+        "value": "",
+        "condition": "personal_customtexts.value == true",
+        "index": 17,
+        "order": 17
+      },
+      "personal_textslot_t3_custom1": {
+        "text": "ui_cmp_textslot_t3_custom1",
+        "type": "textinput",
+        "value": "",
+        "condition": "personal_customtexts.value == true",
+        "index": 18,
+        "order": 18
+      },
+      "personal_textslot_t3_custom2": {
+        "text": "ui_cmp_textslot_t3_custom2",
+        "type": "textinput",
+        "value": "",
+        "condition": "personal_customtexts.value == true",
+        "index": 19,
+        "order": 19
+      },
+      "personal_palette": {
+        "text": "ui_cmp_palette",
+        "index": 20,
+        "order": 20,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_palette_local"
+          },
+          {
+            "value": "universo",
+            "label": "ui_cmp_palette_universo"
+          },
+          {
+            "value": "esmeralda",
+            "label": "ui_cmp_palette_esmeralda"
+          },
+          {
+            "value": "oceano",
+            "label": "ui_cmp_palette_oceano"
+          },
+          {
+            "value": "atardecer",
+            "label": "ui_cmp_palette_atardecer"
+          },
+          {
+            "value": "medianoche",
+            "label": "ui_cmp_palette_medianoche"
+          },
+          {
+            "value": "aurora",
+            "label": "ui_cmp_palette_aurora"
+          },
+          {
+            "value": "lavender",
+            "label": "ui_cmp_palette_lavender"
+          },
+          {
+            "value": "glacier",
+            "label": "ui_cmp_palette_glacier"
+          },
+          {
+            "value": "ink",
+            "label": "ui_cmp_palette_ink"
+          },
+          {
+            "value": "petrol",
+            "label": "ui_cmp_palette_petrol"
+          },
+          {
+            "value": "custom",
+            "label": "ui_cmp_palette_custom"
+          },
+          {
+            "value": "solido",
+            "label": "ui_cmp_palette_solido"
+          },
+          {
+            "value": "copper",
+            "label": "ui_cmp_palette_copper"
+          },
+          {
+            "value": "rose",
+            "label": "ui_cmp_palette_rose"
+          },
+          {
+            "value": "plum",
+            "label": "ui_cmp_palette_plum"
+          },
+          {
+            "value": "amber",
+            "label": "ui_cmp_palette_amber"
+          },
+          {
+            "value": "crimson",
+            "label": "ui_cmp_palette_crimson"
+          }
+        ]
+      },
+      "personal_cycle": {
+        "text": "ui_cmp_cycle",
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_cycle_local"
+          },
+          {
+            "value": "fixed",
+            "label": "ui_cmp_cycle_fixed"
+          },
+          {
+            "value": "step",
+            "label": "ui_cmp_cycle_step"
+          },
+          {
+            "value": "blend",
+            "label": "ui_cmp_cycle_blend"
+          }
+        ],
+        "index": 21,
+        "order": 21
+      },
+      "personal_cycle_curve": {
+        "type": "combo",
+        "value": "local",
+        "text": "ui_cmp_cycle_curve",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_cycle_curve_local"
+          },
+          {
+            "value": "smooth",
+            "label": "ui_cmp_cycle_curve_smooth"
+          },
+          {
+            "value": "linear",
+            "label": "ui_cmp_cycle_curve_linear"
+          },
+          {
+            "value": "ease-in",
+            "label": "ui_cmp_cycle_curve_ease-in"
+          },
+          {
+            "value": "ease-out",
+            "label": "ui_cmp_cycle_curve_ease-out"
+          }
+        ],
+        "order": 22,
+        "index": 22
+      },
+      "personal_cycle_minutes": {
+        "text": "ui_cmp_cycle_minutes",
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_cycle_minutes_local"
+          },
+          {
+            "value": "1",
+            "label": "ui_cmp_cycle_minutes_1"
+          },
+          {
+            "value": "2",
+            "label": "ui_cmp_cycle_minutes_2"
+          },
+          {
+            "value": "5",
+            "label": "ui_cmp_cycle_minutes_5"
+          },
+          {
+            "value": "10",
+            "label": "ui_cmp_cycle_minutes_10"
+          },
+          {
+            "value": "15",
+            "label": "ui_cmp_cycle_minutes_15"
+          },
+          {
+            "value": "30",
+            "label": "ui_cmp_cycle_minutes_30"
+          },
+          {
+            "value": "45",
+            "label": "ui_cmp_cycle_minutes_45"
+          },
+          {
+            "value": "60",
+            "label": "ui_cmp_cycle_minutes_60"
+          },
+          {
+            "value": "90",
+            "label": "ui_cmp_cycle_minutes_90"
+          },
+          {
+            "value": "120",
+            "label": "ui_cmp_cycle_minutes_120"
+          },
+          {
+            "value": "180",
+            "label": "ui_cmp_cycle_minutes_180"
+          },
+          {
+            "value": "240",
+            "label": "ui_cmp_cycle_minutes_240"
+          },
+          {
+            "value": "360",
+            "label": "ui_cmp_cycle_minutes_360"
+          },
+          {
+            "value": "480",
+            "label": "ui_cmp_cycle_minutes_480"
+          }
+        ],
+        "index": 23,
+        "order": 23
+      },
+      "personal_cycle_scope": {
+        "text": "ui_cmp_cycle_scope",
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_cycle_scope_local"
+          },
+          {
+            "value": "all",
+            "label": "ui_cmp_cycle_scope_all"
+          },
+          {
+            "value": "selected",
+            "label": "ui_cmp_cycle_scope_selected"
+          },
+          {
+            "value": "original",
+            "label": "ui_cmp_cycle_scope_original"
+          },
+          {
+            "value": "cool",
+            "label": "ui_cmp_cycle_scope_cool"
+          },
+          {
+            "value": "warm",
+            "label": "ui_cmp_cycle_scope_warm"
+          },
+          {
+            "value": "custom",
+            "label": "ui_cmp_cycle_scope_custom"
+          }
+        ],
+        "index": 24,
+        "order": 24
+      },
+      "personal_cycle_order": {
+        "text": "ui_cmp_cycle_order",
+        "type": "textinput",
+        "value": "",
+        "condition": "personal_cycle_scope.value == \"custom\"",
+        "index": 25,
+        "order": 25
+      },
+      "personal_mat": {
+        "text": "ui_cmp_mat",
+        "index": 26,
+        "order": 26,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_local"
+          },
+          {
+            "value": "classic",
+            "label": "ui_cmp_mat_classic"
+          },
+          {
+            "value": "m1",
+            "label": "ui_cmp_mat_m1"
+          },
+          {
+            "value": "m2",
+            "label": "ui_cmp_mat_m2"
+          },
+          {
+            "value": "m3",
+            "label": "ui_cmp_mat_m3"
+          },
+          {
+            "value": "m4",
+            "label": "ui_cmp_mat_m4"
+          },
+          {
+            "value": "m5",
+            "label": "ui_cmp_mat_m5"
+          }
+        ]
+      },
+      "personal_crossdetails": {
+        "text": "ui_cmp_crossdetails",
+        "type": "bool",
+        "value": false,
+        "index": 27,
+        "order": 27
+      },
+      "personal_crossshape": {
+        "text": "ui_cmp_crossshape",
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_crossshape_local"
+          },
+          {
+            "value": "plus",
+            "label": "ui_cmp_crossshape_plus"
+          },
+          {
+            "value": "diagonal",
+            "label": "ui_cmp_crossshape_diagonal"
+          },
+          {
+            "value": "target",
+            "label": "ui_cmp_crossshape_target"
+          }
+        ],
+        "condition": "personal_crossdetails.value == true",
+        "index": 28,
+        "order": 28
+      },
+      "personal_crosssize": {
+        "text": "ui_cmp_crosssize",
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_crosssize_local"
+          },
+          {
+            "value": "2",
+            "label": "ui_cmp_crosssize_2"
+          },
+          {
+            "value": "3.5",
+            "label": "ui_cmp_crosssize_3.5"
+          },
+          {
+            "value": "5",
+            "label": "ui_cmp_crosssize_5"
+          },
+          {
+            "value": "6.5",
+            "label": "ui_cmp_crosssize_6.5"
+          },
+          {
+            "value": "8",
+            "label": "ui_cmp_crosssize_8"
+          },
+          {
+            "value": "9",
+            "label": "ui_cmp_crosssize_9"
+          },
+          {
+            "value": "11",
+            "label": "ui_cmp_crosssize_11"
+          },
+          {
+            "value": "13",
+            "label": "ui_cmp_crosssize_13"
+          },
+          {
+            "value": "16",
+            "label": "ui_cmp_crosssize_16"
+          }
+        ],
+        "condition": "personal_crossdetails.value == true",
+        "index": 29,
+        "order": 29
+      },
+      "personal_crossgap": {
+        "text": "ui_cmp_crossgap",
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_crossgap_local"
+          },
+          {
+            "value": "1",
+            "label": "ui_cmp_crossgap_1"
+          },
+          {
+            "value": "2",
+            "label": "ui_cmp_crossgap_2"
+          },
+          {
+            "value": "3",
+            "label": "ui_cmp_crossgap_3"
+          },
+          {
+            "value": "4",
+            "label": "ui_cmp_crossgap_4"
+          },
+          {
+            "value": "5",
+            "label": "ui_cmp_crossgap_5"
+          },
+          {
+            "value": "6",
+            "label": "ui_cmp_crossgap_6"
+          }
+        ],
+        "condition": "personal_crossdetails.value == true",
+        "index": 30,
+        "order": 30
+      },
+      "personal_crossweight": {
+        "text": "ui_cmp_crossweight",
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_crossweight_local"
+          },
+          {
+            "value": "0.5",
+            "label": "ui_cmp_crossweight_0.5"
+          },
+          {
+            "value": "1",
+            "label": "ui_cmp_crossweight_1"
+          },
+          {
+            "value": "1.2",
+            "label": "ui_cmp_crossweight_1.2"
+          },
+          {
+            "value": "1.5",
+            "label": "ui_cmp_crossweight_1.5"
+          },
+          {
+            "value": "2",
+            "label": "ui_cmp_crossweight_2"
+          },
+          {
+            "value": "2.2",
+            "label": "ui_cmp_crossweight_2.2"
+          },
+          {
+            "value": "3",
+            "label": "ui_cmp_crossweight_3"
+          },
+          {
+            "value": "4",
+            "label": "ui_cmp_crossweight_4"
+          }
+        ],
+        "condition": "personal_crossdetails.value == true",
+        "index": 31,
+        "order": 31
+      },
+      "personal_mat_cross_on": {
+        "text": "ui_cmp_mat_cross_on",
+        "index": 32,
+        "order": 32,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_cross_on_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_cross_on_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_cross_on_off"
+          }
+        ],
+        "condition": "personal_crossdetails.value == true"
+      },
+      "personal_mat_cross_op": {
+        "text": "ui_cmp_mat_cross_op",
+        "index": 33,
+        "order": 33,
+        "type": "slider",
+        "value": 50,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_crossdetails.value == true"
+      },
+      "personal_mat_cross_col": {
+        "text": "ui_cmp_mat_cross_col",
+        "index": 34,
+        "order": 34,
+        "type": "color",
+        "value": "1 1 1",
+        "condition": "personal_crossdetails.value == true"
+      },
+      "personal_ratio": {
+        "text": "ui_cmp_ratio",
+        "index": 35,
+        "order": 35,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_ratio_local"
+          },
+          {
+            "value": "auto",
+            "label": "ui_cmp_ratio_auto"
+          },
+          {
+            "value": "16:9",
+            "label": "ui_cmp_ratio_16:9"
+          },
+          {
+            "value": "21:9",
+            "label": "ui_cmp_ratio_21:9"
+          },
+          {
+            "value": "32:9",
+            "label": "ui_cmp_ratio_32:9"
+          },
+          {
+            "value": "9:16",
+            "label": "ui_cmp_ratio_9:16"
+          }
+        ]
+      },
+      "personal_oled": {
+        "text": "ui_cmp_oled",
+        "index": 36,
+        "order": 36,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_oled_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_oled_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_oled_off"
+          }
+        ]
+      },
+      "personal_shift": {
+        "text": "ui_cmp_shift",
+        "index": 37,
+        "order": 37,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_shift_local"
+          },
+          {
+            "value": "2",
+            "label": "ui_cmp_shift_2"
+          },
+          {
+            "value": "4",
+            "label": "ui_cmp_shift_4"
+          },
+          {
+            "value": "6",
+            "label": "ui_cmp_shift_6"
+          },
+          {
+            "value": "8",
+            "label": "ui_cmp_shift_8"
+          }
+        ]
+      },
+      "personal_interval": {
+        "text": "ui_cmp_interval",
+        "index": 38,
+        "order": 38,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_interval_local"
+          },
+          {
+            "value": "1",
+            "label": "ui_cmp_interval_1"
+          },
+          {
+            "value": "2",
+            "label": "ui_cmp_interval_2"
+          },
+          {
+            "value": "3",
+            "label": "ui_cmp_interval_3"
+          },
+          {
+            "value": "5",
+            "label": "ui_cmp_interval_5"
+          },
+          {
+            "value": "10",
+            "label": "ui_cmp_interval_10"
+          }
+        ]
+      },
+      "personal_menus": {
+        "text": "ui_cmp_menus",
+        "index": 39,
+        "order": 39,
+        "type": "bool",
+        "value": false
+      },
+      "personal_position": {
+        "text": "ui_cmp_position",
+        "index": 40,
+        "order": 40,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_position_local"
+          },
+          {
+            "value": "tl",
+            "label": "ui_cmp_position_tl"
+          },
+          {
+            "value": "tc",
+            "label": "ui_cmp_position_tc"
+          },
+          {
+            "value": "tr",
+            "label": "ui_cmp_position_tr"
+          },
+          {
+            "value": "bl",
+            "label": "ui_cmp_position_bl"
+          },
+          {
+            "value": "bc",
+            "label": "ui_cmp_position_bc"
+          },
+          {
+            "value": "br",
+            "label": "ui_cmp_position_br"
+          }
+        ],
+        "condition": "personal_menus.value == true"
+      },
+      "personal_skin": {
+        "text": "ui_cmp_skin",
+        "index": 41,
+        "order": 41,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_skin_local"
+          },
+          {
+            "value": "glass",
+            "label": "ui_cmp_skin_glass"
+          },
+          {
+            "value": "light",
+            "label": "ui_cmp_skin_light"
+          },
+          {
+            "value": "dark",
+            "label": "ui_cmp_skin_dark"
+          }
+        ],
+        "condition": "personal_menus.value == true"
+      },
+      "personal_hide": {
+        "text": "ui_cmp_hide",
+        "index": 42,
+        "order": 42,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_hide_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_hide_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_hide_off"
+          }
+        ],
+        "condition": "personal_menus.value == true"
+      },
+      "personal_intro": {
+        "text": "ui_cmp_intro",
+        "index": 43,
+        "order": 43,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_intro_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_intro_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_intro_off"
+          }
+        ],
+        "condition": "personal_menus.value == true"
+      },
+      "personal_delay": {
+        "text": "ui_cmp_delay",
+        "index": 44,
+        "order": 44,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_delay_local"
+          },
+          {
+            "value": "1",
+            "label": "ui_cmp_delay_1"
+          },
+          {
+            "value": "2",
+            "label": "ui_cmp_delay_2"
+          },
+          {
+            "value": "3",
+            "label": "ui_cmp_delay_3"
+          },
+          {
+            "value": "4",
+            "label": "ui_cmp_delay_4"
+          },
+          {
+            "value": "5",
+            "label": "ui_cmp_delay_5"
+          },
+          {
+            "value": "6",
+            "label": "ui_cmp_delay_6"
+          },
+          {
+            "value": "7",
+            "label": "ui_cmp_delay_7"
+          },
+          {
+            "value": "8",
+            "label": "ui_cmp_delay_8"
+          },
+          {
+            "value": "9",
+            "label": "ui_cmp_delay_9"
+          },
+          {
+            "value": "10",
+            "label": "ui_cmp_delay_10"
+          },
+          {
+            "value": "11",
+            "label": "ui_cmp_delay_11"
+          },
+          {
+            "value": "12",
+            "label": "ui_cmp_delay_12"
+          },
+          {
+            "value": "13",
+            "label": "ui_cmp_delay_13"
+          },
+          {
+            "value": "14",
+            "label": "ui_cmp_delay_14"
+          },
+          {
+            "value": "15",
+            "label": "ui_cmp_delay_15"
+          },
+          {
+            "value": "20",
+            "label": "ui_cmp_delay_20"
+          },
+          {
+            "value": "25",
+            "label": "ui_cmp_delay_25"
+          },
+          {
+            "value": "30",
+            "label": "ui_cmp_delay_30"
+          }
+        ],
+        "condition": "personal_menus.value == true"
+      },
+      "personal_clockdetails": {
+        "text": "ui_cmp_clockdetails",
+        "index": 45,
+        "order": 45,
+        "type": "bool",
+        "value": false
+      },
+      "personal_clockstyle": {
+        "text": "ui_cmp_clockstyle",
+        "index": 46,
+        "order": 46,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_clockstyle_local"
+          },
+          {
+            "value": "digital",
+            "label": "ui_cmp_clockstyle_digital"
+          },
+          {
+            "value": "words",
+            "label": "ui_cmp_clockstyle_words"
+          }
+        ],
+        "condition": "personal_clockdetails.value == true"
+      },
+      "personal_hrs": {
+        "text": "ui_cmp_hrs",
+        "index": 47,
+        "order": 47,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_hrs_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_hrs_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_hrs_off"
+          }
+        ],
+        "condition": "personal_clockdetails.value == true"
+      },
+      "personal_min": {
+        "text": "ui_cmp_min",
+        "index": 48,
+        "order": 48,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_min_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_min_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_min_off"
+          }
+        ],
+        "condition": "personal_clockdetails.value == true"
+      },
+      "personal_sec": {
+        "text": "ui_cmp_sec",
+        "index": 49,
+        "order": 49,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_sec_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_sec_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_sec_off"
+          }
+        ],
+        "condition": "personal_clockdetails.value == true"
+      },
+      "personal_ms": {
+        "text": "ui_cmp_ms",
+        "index": 50,
+        "order": 50,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_ms_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_ms_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_ms_off"
+          }
+        ],
+        "condition": "personal_clockdetails.value == true"
+      },
+      "personal_per": {
+        "text": "ui_cmp_per",
+        "index": 51,
+        "order": 51,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_per_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_per_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_per_off"
+          }
+        ],
+        "condition": "personal_clockdetails.value == true"
+      },
+      "personal_dow": {
+        "text": "ui_cmp_dow",
+        "index": 52,
+        "order": 52,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_dow_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_dow_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_dow_off"
+          }
+        ],
+        "condition": "personal_clockdetails.value == true"
+      },
+      "personal_dabbr": {
+        "text": "ui_cmp_dabbr",
+        "index": 53,
+        "order": 53,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_dabbr_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_dabbr_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_dabbr_off"
+          }
+        ],
+        "condition": "personal_clockdetails.value == true"
+      },
+      "personal_dnum": {
+        "text": "ui_cmp_dnum",
+        "index": 54,
+        "order": 54,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_dnum_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_dnum_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_dnum_off"
+          }
+        ],
+        "condition": "personal_clockdetails.value == true"
+      },
+      "personal_mon": {
+        "text": "ui_cmp_mon",
+        "index": 55,
+        "order": 55,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mon_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mon_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mon_off"
+          }
+        ],
+        "condition": "personal_clockdetails.value == true"
+      },
+      "personal_mabbr": {
+        "text": "ui_cmp_mabbr",
+        "index": 56,
+        "order": 56,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mabbr_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mabbr_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mabbr_off"
+          }
+        ],
+        "condition": "personal_clockdetails.value == true"
+      },
+      "personal_year": {
+        "text": "ui_cmp_year",
+        "index": 57,
+        "order": 57,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_year_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_year_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_year_off"
+          }
+        ],
+        "condition": "personal_clockdetails.value == true"
+      },
+      "personal_yabbr": {
+        "text": "ui_cmp_yabbr",
+        "index": 58,
+        "order": 58,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_yabbr_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_yabbr_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_yabbr_off"
+          }
+        ],
+        "condition": "personal_clockdetails.value == true"
+      },
+      "personal_clockappearance": {
+        "text": "ui_cmp_clockappearance",
+        "index": 59,
+        "order": 59,
+        "type": "bool",
+        "value": false
+      },
+      "personal_clock_op": {
+        "text": "ui_cmp_clock_op",
+        "index": 60,
+        "order": 60,
+        "type": "slider",
+        "value": 60,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_clockappearance.value == true"
+      },
+      "personal_clock_sz": {
+        "text": "ui_cmp_clock_sz",
+        "index": 61,
+        "order": 61,
+        "type": "slider",
+        "value": 100,
+        "min": 50,
+        "max": 200,
+        "step": 1,
+        "condition": "personal_clockappearance.value == true"
+      },
+      "personal_clock_dop": {
+        "text": "ui_cmp_clock_dop",
+        "index": 62,
+        "order": 62,
+        "type": "slider",
+        "value": 60,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_clockappearance.value == true"
+      },
+      "personal_clock_dsz": {
+        "text": "ui_cmp_clock_dsz",
+        "index": 63,
+        "order": 63,
+        "type": "slider",
+        "value": 100,
+        "min": 50,
+        "max": 200,
+        "step": 1,
+        "condition": "personal_clockappearance.value == true"
+      },
+      "personal_clock_col": {
+        "text": "ui_cmp_clock_col",
+        "index": 64,
+        "order": 64,
+        "type": "color",
+        "value": "1 1 1",
+        "condition": "personal_clockappearance.value == true"
+      },
+      "personal_clock_dcol": {
+        "text": "ui_cmp_clock_dcol",
+        "index": 65,
+        "order": 65,
+        "type": "color",
+        "value": "1 1 1",
+        "condition": "personal_clockappearance.value == true"
+      },
+      "personal_customcolors": {
+        "text": "ui_cmp_customcolors",
+        "index": 66,
+        "order": 66,
+        "type": "bool",
+        "value": false
+      },
+      "personal_color1": {
+        "text": "ui_cmp_color1",
+        "index": 67,
+        "order": 67,
+        "type": "color",
+        "value": "0 0 0",
+        "condition": "personal_customcolors.value == true"
+      },
+      "personal_color2": {
+        "text": "ui_cmp_color2",
+        "index": 68,
+        "order": 68,
+        "type": "color",
+        "value": "0.502 0.502 0.502",
+        "condition": "personal_customcolors.value == true"
+      },
+      "personal_color3": {
+        "text": "ui_cmp_color3",
+        "index": 69,
+        "order": 69,
+        "type": "color",
+        "value": "0.102 0.102 0.102",
+        "condition": "personal_customcolors.value == true"
+      },
+      "personal_solidcolor": {
+        "text": "ui_cmp_solidcolor",
+        "index": 70,
+        "order": 70,
+        "type": "color",
+        "value": "0 0 0",
+        "condition": "personal_customcolors.value == true"
+      },
+      "personal_effects": {
+        "text": "ui_cmp_effects",
+        "index": 71,
+        "order": 71,
+        "type": "bool",
+        "value": false
+      },
+      "personal_performance": {
+        "text": "ui_cmp_performance",
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_performance_local"
+          },
+          {
+            "value": "balanced",
+            "label": "ui_cmp_performance_balanced"
+          },
+          {
+            "value": "eco",
+            "label": "ui_cmp_performance_eco"
+          },
+          {
+            "value": "detail",
+            "label": "ui_cmp_performance_detail"
+          }
+        ],
+        "index": 72,
+        "order": 72
+      },
+      "personal_framerate": {
+        "type": "combo",
+        "value": "local",
+        "text": "ui_cmp_framerate",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_framerate_local"
+          },
+          {
+            "value": "auto",
+            "label": "ui_cmp_framerate_auto"
+          },
+          {
+            "value": "12",
+            "label": "ui_cmp_framerate_12"
+          },
+          {
+            "value": "18",
+            "label": "ui_cmp_framerate_18"
+          },
+          {
+            "value": "24",
+            "label": "ui_cmp_framerate_24"
+          },
+          {
+            "value": "30",
+            "label": "ui_cmp_framerate_30"
+          },
+          {
+            "value": "45",
+            "label": "ui_cmp_framerate_45"
+          },
+          {
+            "value": "60",
+            "label": "ui_cmp_framerate_60"
+          }
+        ],
+        "order": 73,
+        "index": 73
+      },
+      "personal_speed": {
+        "text": "ui_cmp_speed",
+        "index": 74,
+        "order": 74,
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 300,
+        "step": 1,
+        "condition": "personal_effects.value == true"
+      },
+      "personal_strength": {
+        "text": "ui_cmp_strength",
+        "index": 75,
+        "order": 75,
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 250,
+        "step": 1,
+        "condition": "personal_effects.value == true"
+      },
+      "personal_freq": {
+        "text": "ui_cmp_freq",
+        "index": 76,
+        "order": 76,
+        "type": "slider",
+        "value": 100,
+        "min": 40,
+        "max": 250,
+        "step": 1,
+        "condition": "personal_effects.value == true"
+      },
+      "personal_bright": {
+        "text": "ui_cmp_bright",
+        "index": 77,
+        "order": 77,
+        "type": "slider",
+        "value": 110,
+        "min": 40,
+        "max": 200,
+        "step": 1,
+        "condition": "personal_effects.value == true"
+      },
+      "personal_blur": {
+        "text": "ui_cmp_blur",
+        "index": 78,
+        "order": 78,
+        "type": "slider",
+        "value": 70,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_effects.value == true"
+      },
+      "personal_dark": {
+        "text": "ui_cmp_dark",
+        "index": 79,
+        "order": 79,
+        "type": "slider",
+        "value": 60,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_effects.value == true"
+      },
+      "personal_noiseamt": {
+        "text": "ui_cmp_noiseamt",
+        "index": 80,
+        "order": 80,
+        "type": "slider",
+        "value": 50,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_effects.value == true"
+      },
+      "personal_noiseop": {
+        "text": "ui_cmp_noiseop",
+        "index": 81,
+        "order": 81,
+        "type": "slider",
+        "value": 25,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_effects.value == true"
+      },
+      "personal_matdetail": {
+        "text": "ui_cmp_matdetail",
+        "index": 82,
+        "order": 82,
+        "type": "bool",
+        "value": false
+      },
+      "personal_mat_grid_on": {
+        "text": "ui_cmp_mat_grid_on",
+        "index": 83,
+        "order": 83,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_grid_on_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_grid_on_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_grid_on_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_grid_op": {
+        "text": "ui_cmp_mat_grid_op",
+        "index": 84,
+        "order": 84,
+        "type": "slider",
+        "value": 8,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_grid_col": {
+        "text": "ui_cmp_mat_grid_col",
+        "index": 85,
+        "order": 85,
+        "type": "color",
+        "value": "1 1 1",
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_major_on": {
+        "text": "ui_cmp_mat_major_on",
+        "index": 86,
+        "order": 86,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_major_on_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_major_on_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_major_on_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_major_op": {
+        "text": "ui_cmp_mat_major_op",
+        "index": 87,
+        "order": 87,
+        "type": "slider",
+        "value": 62,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_major_col": {
+        "text": "ui_cmp_mat_major_col",
+        "index": 88,
+        "order": 88,
+        "type": "color",
+        "value": "1 1 1",
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_nums_on": {
+        "text": "ui_cmp_mat_nums_on",
+        "index": 89,
+        "order": 89,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_nums_on_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_nums_on_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_nums_on_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_nums_op": {
+        "text": "ui_cmp_mat_nums_op",
+        "index": 90,
+        "order": 90,
+        "type": "slider",
+        "value": 40,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_nums_col": {
+        "text": "ui_cmp_mat_nums_col",
+        "index": 91,
+        "order": 91,
+        "type": "color",
+        "value": "1 1 1",
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_ruler_on": {
+        "text": "ui_cmp_mat_ruler_on",
+        "index": 92,
+        "order": 92,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_ruler_on_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_ruler_on_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_ruler_on_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_ruler_op": {
+        "text": "ui_cmp_mat_ruler_op",
+        "index": 93,
+        "order": 93,
+        "type": "slider",
+        "value": 45,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_ruler_col": {
+        "text": "ui_cmp_mat_ruler_col",
+        "index": 94,
+        "order": 94,
+        "type": "color",
+        "value": "1 1 1",
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_arc1_on": {
+        "text": "ui_cmp_mat_arc1_on",
+        "index": 95,
+        "order": 95,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_arc1_on_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_arc1_on_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_arc1_on_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_arc1_op": {
+        "text": "ui_cmp_mat_arc1_op",
+        "index": 96,
+        "order": 96,
+        "type": "slider",
+        "value": 50,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_arc1_col": {
+        "text": "ui_cmp_mat_arc1_col",
+        "index": 97,
+        "order": 97,
+        "type": "color",
+        "value": "1 1 1",
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_arc2_on": {
+        "text": "ui_cmp_mat_arc2_on",
+        "index": 98,
+        "order": 98,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_arc2_on_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_arc2_on_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_arc2_on_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_arc2_op": {
+        "text": "ui_cmp_mat_arc2_op",
+        "index": 99,
+        "order": 99,
+        "type": "slider",
+        "value": 50,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_arc2_col": {
+        "text": "ui_cmp_mat_arc2_col",
+        "index": 100,
+        "order": 100,
+        "type": "color",
+        "value": "1 1 1",
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_t1_on": {
+        "text": "ui_cmp_mat_t1_on",
+        "index": 101,
+        "order": 101,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_t1_on_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_t1_on_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_t1_on_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_t1_op": {
+        "text": "ui_cmp_mat_t1_op",
+        "index": 102,
+        "order": 102,
+        "type": "slider",
+        "value": 60,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_t1_col": {
+        "text": "ui_cmp_mat_t1_col",
+        "index": 103,
+        "order": 103,
+        "type": "color",
+        "value": "1 1 1",
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_t2_on": {
+        "text": "ui_cmp_mat_t2_on",
+        "index": 104,
+        "order": 104,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_t2_on_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_t2_on_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_t2_on_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_t2_op": {
+        "text": "ui_cmp_mat_t2_op",
+        "index": 105,
+        "order": 105,
+        "type": "slider",
+        "value": 50,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_t2_col": {
+        "text": "ui_cmp_mat_t2_col",
+        "index": 106,
+        "order": 106,
+        "type": "color",
+        "value": "1 1 1",
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_t3_on": {
+        "text": "ui_cmp_mat_t3_on",
+        "index": 107,
+        "order": 107,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_t3_on_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_t3_on_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_t3_on_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_t3_op": {
+        "text": "ui_cmp_mat_t3_op",
+        "index": 108,
+        "order": 108,
+        "type": "slider",
+        "value": 55,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_t3_col": {
+        "text": "ui_cmp_mat_t3_col",
+        "index": 109,
+        "order": 109,
+        "type": "color",
+        "value": "1 1 1",
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_t1_sz": {
+        "text": "ui_cmp_mat_t1_sz",
+        "index": 110,
+        "order": 110,
+        "type": "slider",
+        "value": 100,
+        "min": 50,
+        "max": 150,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_t2_sz": {
+        "text": "ui_cmp_mat_t2_sz",
+        "index": 111,
+        "order": 111,
+        "type": "slider",
+        "value": 105,
+        "min": 50,
+        "max": 120,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_t3_sz": {
+        "text": "ui_cmp_mat_t3_sz",
+        "index": 112,
+        "order": 112,
+        "type": "slider",
+        "value": 100,
+        "min": 50,
+        "max": 120,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_lines_col": {
+        "text": "ui_cmp_mat_lines_col",
+        "index": 113,
+        "order": 113,
+        "type": "color",
+        "value": "1 1 1",
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_labels_col": {
+        "text": "ui_cmp_mat_labels_col",
+        "index": 114,
+        "order": 114,
+        "type": "color",
+        "value": "1 1 1",
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_labels_op": {
+        "text": "ui_cmp_mat_labels_op",
+        "index": 115,
+        "order": 115,
+        "type": "slider",
+        "value": 45,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_ln15": {
+        "text": "ui_cmp_mat_ln15",
+        "index": 116,
+        "order": 116,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_ln15_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_ln15_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_ln15_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_lb15": {
+        "text": "ui_cmp_mat_lb15",
+        "index": 117,
+        "order": 117,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_lb15_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_lb15_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_lb15_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_lo15": {
+        "text": "ui_cmp_mat_lo15",
+        "index": 118,
+        "order": 118,
+        "type": "slider",
+        "value": 20,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_ln30": {
+        "text": "ui_cmp_mat_ln30",
+        "index": 119,
+        "order": 119,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_ln30_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_ln30_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_ln30_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_lb30": {
+        "text": "ui_cmp_mat_lb30",
+        "index": 120,
+        "order": 120,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_lb30_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_lb30_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_lb30_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_lo30": {
+        "text": "ui_cmp_mat_lo30",
+        "index": 121,
+        "order": 121,
+        "type": "slider",
+        "value": 20,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_ln45": {
+        "text": "ui_cmp_mat_ln45",
+        "index": 122,
+        "order": 122,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_ln45_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_ln45_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_ln45_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_lb45": {
+        "text": "ui_cmp_mat_lb45",
+        "index": 123,
+        "order": 123,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_lb45_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_lb45_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_lb45_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_lo45": {
+        "text": "ui_cmp_mat_lo45",
+        "index": 124,
+        "order": 124,
+        "type": "slider",
+        "value": 40,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_ln60": {
+        "text": "ui_cmp_mat_ln60",
+        "index": 125,
+        "order": 125,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_ln60_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_ln60_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_ln60_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_lb60": {
+        "text": "ui_cmp_mat_lb60",
+        "index": 126,
+        "order": 126,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_lb60_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_lb60_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_lb60_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_lo60": {
+        "text": "ui_cmp_mat_lo60",
+        "index": 127,
+        "order": 127,
+        "type": "slider",
+        "value": 20,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_ln75": {
+        "text": "ui_cmp_mat_ln75",
+        "index": 128,
+        "order": 128,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_ln75_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_ln75_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_ln75_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_lb75": {
+        "text": "ui_cmp_mat_lb75",
+        "index": 129,
+        "order": 129,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_mat_lb75_local"
+          },
+          {
+            "value": "on",
+            "label": "ui_cmp_mat_lb75_on"
+          },
+          {
+            "value": "off",
+            "label": "ui_cmp_mat_lb75_off"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_mat_lo75": {
+        "text": "ui_cmp_mat_lo75",
+        "index": 130,
+        "order": 130,
+        "type": "slider",
+        "value": 20,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "condition": "personal_matdetail.value == true"
+      },
+      "personal_corner": {
+        "text": "ui_cmp_corner",
+        "index": 131,
+        "order": 131,
+        "type": "combo",
+        "value": "local",
+        "options": [
+          {
+            "value": "local",
+            "label": "ui_cmp_corner_local"
+          },
+          {
+            "value": "create",
+            "label": "ui_cmp_corner_create"
+          },
+          {
+            "value": "busy",
+            "label": "ui_cmp_corner_busy"
+          }
+        ],
+        "condition": "personal_matdetail.value == true"
+      }
+    }
+  },
+  "preview": "preview.gif",
+  "ratingsex": "none",
+  "ratingviolence": "none",
+  "tags": [
+    "Relaxing"
+  ],
+  "title": "Focus Mat | Seyul",
+  "type": "web",
+  "version": 1,
+  "visibility": "private"
+}
