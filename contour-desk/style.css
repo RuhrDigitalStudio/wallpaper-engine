@@ -1,0 +1,116 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+  background: #0a161c;
+}
+*, *::before, *::after { box-sizing: border-box }
+[hidden] { display: none !important }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden }
+button, input { font: inherit }
+button { cursor: pointer }
+button:disabled, input:disabled { cursor: default; opacity: .46 }
+button, input, [tabindex] { -webkit-tap-highlight-color: transparent }
+:focus-visible { outline: 2px solid var(--accent, #8ee4cf); outline-offset: 3px }
+#settings { user-select: none }
+#settings input[type="text"], #settings textarea { user-select: text }
+#art, .art-crossfade { position: fixed; inset: 0; width: 100%; height: 100%; display: block }
+.art-crossfade { pointer-events: none }
+@media (prefers-reduced-motion: reduce) { .art-crossfade { display: none } }
+#display {
+  position: fixed; inset: 0; display: flex; align-items: center;
+  padding: clamp(24px, 8vw, 220px); pointer-events: none;
+  color: var(--ink, #e1efed);
+  transform: translate(var(--oled-x, 0px), var(--oled-y, 0px));
+ }
+#display[data-placement="center"] { justify-content: center; text-align: center }
+#display[data-placement="right"] { justify-content: flex-end; text-align: end }
+.hero {
+  --headline-size: clamp(32px, 6.9vw, 150px); width: min(660px, 66vw);
+  padding: clamp(19px, 3vw, 44px) clamp(18px, 3vw, 38px);
+  border-inline-start: 1px solid color-mix(in srgb, currentColor 50%, transparent);
+  background: linear-gradient(90deg, #09191f63 0%, #09191f00 95%);
+  text-shadow: 0 2px 12px #000b;
+}
+#display[data-placement="center"] .hero { border-inline: 0; background: none }
+#display[data-placement="right"] .hero { border-inline: 0; border-inline-end: 1px solid #fff6; background: linear-gradient(270deg, #09191f63, #09191f00 95%) }
+.hero-caption {
+  font-size: clamp(10px, 1.08vw, 18px); font-weight: 600; opacity: .83;
+  letter-spacing: .16em; margin: 0 0 clamp(10px, 1.35vw, 25px); overflow-wrap: anywhere;
+}
+.hero-primary { position: relative; min-height: 1.05em }
+.hero-message, .hero-clock {
+  display: block; margin: 0; max-width: 100%;
+  font-size: calc(var(--headline-size) * var(--text-scale, 1));
+  font-weight: 590; line-height: .96; letter-spacing: -.055em; overflow-wrap: anywhere;
+}
+.hero-clock { font-variant-numeric: tabular-nums }
+.hero-date { display: block; font-size: clamp(12px, 1.3vw, 22px); opacity: .84; margin-top: 12px; overflow-wrap: anywhere }
+.hero-note {
+  display: block; max-width: 100%; opacity: .73; margin: clamp(12px, 1.7vw, 27px) 0 0;
+  font-size: clamp(12px, 1.16vw, 19px); line-height: 1.45; overflow-wrap: anywhere;
+}
+.hero-trigger {
+  position: absolute; inset: -6px; background: transparent; border: 0;
+  border-radius: 12px; pointer-events: auto;
+}
+#dock { position: fixed; z-index: 4; inset-inline-end: max(20px, env(safe-area-inset-right)); top: max(20px, env(safe-area-inset-top)) }
+#dock[data-anchor="bottom"] { top: auto; bottom: max(20px, env(safe-area-inset-bottom)) }
+#open-settings {
+  display: flex; align-items: center; gap: 10px; min-height: 45px; padding: 8px 14px;
+  font-size: 13px;
+}
+#dock.idle .dock-label { display: none }
+#dock.idle #open-settings { padding: 8px 12px; opacity: .68 }
+#dock.idle #open-settings:is(:hover, :focus-visible) { opacity: 1 }
+.settings-ui-panel .contour-subnav {
+  display: grid;
+  grid-template-columns: repeat(var(--subpage-count), minmax(0, 1fr));
+  margin-bottom: 20px;
+}
+.contour-subnav .tab { justify-content: center; min-width: 0 }
+.text-field {
+  width: 100%; display: block; min-height: 41px; padding: 8px 10px; color: var(--fg);
+  background: var(--well); border: 1px solid var(--line); border-radius: 7px; font-size: 14px; user-select: text;
+}
+.text-source { display: flex; align-items: center; justify-content: space-between; gap: 7px; min-height: 25px; padding-block-start: 4px; color: var(--muted); font-size: 12px }
+.text-source .button { min-height: 29px; padding: 3px 7px; font-size: 11px }
+.clock-preview {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; margin: 0 0 12px;
+  background: var(--well);
+}
+.clock-preview strong { font-size: 15px }
+.clock-preview small { display: block; color: var(--muted); margin-top: 4px; line-height: 1.45 }
+.palette-family-filter { margin-bottom: 12px }
+.palette-swatch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(136px, 100%), 1fr));
+  gap: 8px;
+}
+.palette-swatch-grid .swatch-button { text-align: start; min-height: 46px }
+.swatch-bar { display: block; height: 6px; margin-bottom: 5px; border-radius: 10px }
+.color-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px }
+.color-row label { display: grid; flex: 1 1 42px; min-width: 0; gap: 4px; color: var(--muted); font-size: 11px }
+.color-row input { width: 100%; height: 32px; border: 1px solid var(--line); padding: 2px; border-radius: 6px; background: var(--well); cursor: pointer }
+.playlist { list-style: none; padding: 0; margin: 0 0 10px }
+.playlist li {
+  display: flex; align-items: center; gap: 5px; min-height: 35px; margin-block: 4px;
+  border: 1px solid var(--line); border-radius: 6px; padding: 3px 5px; background: var(--well);
+}
+.playlist li[data-target="true"] { outline: 2px solid var(--accent) }
+.playlist li > span { flex: 1; min-width: 0; overflow-wrap: anywhere; font-size: 13px }
+.playlist .button { min-height: 30px; min-width: 32px }
+.playlist-pages { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px }
+.playlist-link { margin-top: 10px }
+.drag-handle { cursor: grab; touch-action: none }
+.drag-handle:active { cursor: grabbing }
+.format-preview { display: block; width: 26px; height: 12px; border: 1px solid var(--accent); border-radius: 3px; margin: 1px auto 5px }
+.format-preview.portrait { width: 9px; height: 15px }
+.format-preview.ultrawide { width: 30px; height: 9px }
+@media (max-width: 770px) {
+  .hero { width: min(570px, 84vw); padding-inline: 18px }
+  .contour-subnav .tab { flex-direction: column; padding-inline: 4px }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0s !important }
+}
