@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Midnight Station</title>
+  <link rel="stylesheet" href="settings-ui.css">
+  <link rel="stylesheet" href="station.css">
+  <link rel="stylesheet" href="art/panorama-water-mask.css">
+  <link rel="stylesheet" href="art/coast-motion-mask.css">
+</head>
+<body>
+  <div id="wallpaper">
+    <div id="scene-frame">
+    <div id="composition" aria-hidden="true">
+      <img class="plate rain-base" src="art/coastal-backplate.webp" alt="">
+      <img id="sky" class="plate rain-base" src="art/sky.webp" alt="">
+      <img id="rain-art" class="plate" data-detailed="art/rain-5k.webp" alt="" hidden>
+      <img id="clouds-high" class="plate" src="art/clouds-high.webp" alt="">
+      <img id="clouds-low" class="plate" src="art/clouds-low.webp" alt="">
+      <img id="ridge" class="plate rain-base" src="art/pine-ridge.webp" alt="">
+      <img id="ridge-far" class="detail" src="art/distant-ridge.webp" alt="" width="1020" height="395">
+      <img id="valley-mist" class="detail atmosphere" src="art/valley-mist.webp" alt="" width="895" height="276">
+      <img id="mountain-vapor" class="detail atmosphere" src="art/mountain-vapor.webp" alt="" width="860" height="209">
+      <img id="sea" class="plate rain-base" src="art/sea.webp" alt="">
+      <img class="plate rain-base" src="art/coastal-fence.webp" alt="">
+      <img class="detail rain-base storm-upper-rail" src="art/storm-upper-rail.webp" alt="" width="720" height="153">
+      <img class="plate rain-base" src="art/tracks.webp" alt="">
+      <img class="plate rain-base" src="art/station.webp" alt="">
+      <div id="lamps" aria-hidden="true">
+        <img id="signal-halo" class="detail" src="art/signal-halo.webp" alt="" width="78" height="62">
+        <img id="lamp-far" class="detail" src="art/lamp-far.webp" alt="" width="120" height="101">
+        <img id="lamp-middle" class="detail" src="art/lamp-middle.webp" alt="" width="213" height="185">
+        <img id="lamp-near" class="detail" src="art/lamp-near.webp" alt="" width="310" height="247">
+      </div>
+      <div id="clear-station" aria-hidden="true">
+        <img class="plate" src="art/clear-night.webp" data-detailed="art/clear-night-5k.webp" alt="">
+        <img id="clear-day" class="plate" src="art/clear-day.webp" data-detailed="art/clear-day-5k.webp" alt="">
+      </div>
+      <div id="wide-coast" hidden>
+        <img alt="" data-plate="art/panorama-storm.webp">
+        <div id="wide-clear">
+          <img alt="" data-plate="art/panorama-night.webp">
+          <img id="wide-day" alt="" data-plate="art/panorama-day.webp">
+        </div>
+      </div>
+      <div id="canopy-clean" class="bank-layer canopy-detail">
+        <img class="bank-storm" src="art/canopy-clean-storm.webp" alt="">
+        <img class="bank-night" src="art/canopy-clean-night.webp" alt="">
+        <img class="bank-day" src="art/canopy-clean-day.webp" alt="">
+      </div>
+      <div id="twilight-color"></div>
+      <img id="day-clouds" class="detail atmosphere" src="art/day-clouds.webp" alt="" width="1040" height="248">
+      <div class="detail-layer atmosphere-layer">
+        <div class="atmosphere-drift">
+          <img id="shore-mist" class="detail atmosphere" src="art/shore-mist.webp" alt="" width="740" height="252">
+          <div id="sea-mist" class="detail motion-layer" data-flow="fog" data-cycle="0.13 2.4 116 5 0.86"></div>
+          <img class="detail motion-layer" src="art/ridge-veil.webp" width="880" height="175" alt="" style="left:-27px;top:292px" data-flow="fog" data-cycle="0.11 1.3 96 7 0.64">
+          <img class="detail motion-layer" src="art/pine-wisps.webp" width="535" height="133" alt="" style="left:224px;top:351px" data-flow="fog" data-cycle="0.18 2.1 -58 11 0.83">
+          <img class="detail motion-layer" src="art/seaward-haze.webp" width="547" height="114" alt="" style="left:-66px;top:501px" data-flow="fog" data-cycle="0.22 0.3 64 8 0.95">
+          <img class="detail motion-layer" src="art/valley-stream.webp" width="665" height="149" alt="" style="left:104px;top:416px" data-flow="fog" data-cycle="0.16 4.7 79 10 0.61">
+        </div>
+      </div>
+      <canvas id="stars" width="1970" height="575"></canvas>
+      <img id="cirrus" class="detail sky-drift" src="art/cirrus-motion.webp" alt="">
+      <img id="coastal-clouds" class="detail sky-drift" src="art/coastal-cloud-motion.webp" alt="">
+      <div id="water-motion">
+        <div id="sea-effects">
+          <img id="surf-foam" class="detail water-light" src="art/surf-foam.webp" alt="" width="455" height="310">
+          <img id="sea-wash" class="detail" src="art/sea-wash.webp" alt="" width="424" height="263">
+          <img id="breaker-foam" class="detail" src="art/breaker-foam.webp" alt="" width="325" height="182">
+          <img class="detail motion-layer" src="art/offshore-swell.webp" width="406" height="80" alt="" style="left:-24px;top:555px" data-flow="sea" data-cycle="0.54 1.5 26 6 0.68">
+          <img class="detail motion-layer" src="art/deep-current.webp" width="397" height="130" alt="" style="left:-63px;top:574px" data-flow="sea" data-cycle="0.44 2.3 -24 7 0.57">
+          <img class="detail motion-layer" src="art/coastal-combers.webp" width="320" height="98" alt="" style="left:36px;top:583px" data-flow="sea" data-cycle="1.01 2.7 27 9 0.95">
+          <img class="detail motion-layer" src="art/shoreline-lace.webp" width="250" height="110" alt="" style="left:5px;top:597px" data-flow="sea" data-cycle="1.18 3.8 26 11 0.99">
+          <img class="detail motion-layer" src="art/receding-foam.webp" width="300" height="110" alt="" style="left:-42px;top:600px" data-flow="sea" data-cycle="0.78 1.4 -32 7 0.76">
+          <img class="detail motion-layer" src="art/wave-spray.webp" width="310" height="105" alt="" style="left:19px;top:575px" data-flow="sea" data-cycle="1.33 4.5 24 7 0.83">
+        </div>
+        <canvas id="ocean" width="1038" height="373"></canvas>
+      </div>
+      <div id="shore-repair">
+        <div class="bank-layer shore-wood">
+          <img class="bank-storm" alt="" src="art/shore-rail-repair-storm.webp">
+          <img class="bank-night" alt="" src="art/shore-rail-repair-night.webp">
+          <img class="bank-day" alt="" src="art/shore-rail-repair-day.webp">
+        </div>
+      </div>
+      <div id="wide-bank" hidden>
+        <div class="bank-layer bank-rear">
+          <img class="bank-storm" alt="" data-plate="art/panorama-bank-storm.webp">
+          <img class="bank-night" alt="" data-plate="art/panorama-bank-night.webp">
+          <img class="bank-day" alt="" data-plate="art/panorama-bank-day.webp">
+        </div>
+        <div class="bank-layer bank-shrubs">
+          <img class="bank-storm" alt="" data-plate="art/panorama-shrubs-storm.webp">
+          <img class="bank-night" alt="" data-plate="art/panorama-shrubs-night.webp">
+          <img class="bank-day" alt="" data-plate="art/panorama-shrubs-day.webp">
+        </div>
+        <div class="bank-layer bank-rail">
+          <img class="bank-storm" alt="" data-plate="art/panorama-rail-storm.webp">
+          <img class="bank-night" alt="" data-plate="art/panorama-rail-night.webp">
+          <img class="bank-day" alt="" data-plate="art/panorama-rail-day.webp">
+        </div>
+        <div class="bank-layer bank-front">
+          <img class="bank-storm" alt="" data-plate="art/panorama-plants-storm.webp">
+          <img class="bank-night" alt="" data-plate="art/panorama-plants-night.webp">
+          <img class="bank-day" alt="" data-plate="art/panorama-plants-day.webp">
+        </div>
+      </div>
+      <div id="shore-plants" class="bank-layer shore-plants">
+        <img class="bank-storm" alt="" src="art/shore-plant-crossings-storm.webp">
+        <img class="bank-night" alt="" src="art/shore-plant-crossings-night.webp">
+        <img class="bank-day" alt="" src="art/shore-plant-crossings-day.webp">
+      </div>
+      <div id="canopy-leaves" class="bank-layer canopy-detail">
+        <img class="bank-storm" src="art/canopy-branch-storm.webp" alt="">
+        <img class="bank-night" src="art/canopy-branch-night.webp" alt="">
+        <img class="bank-day" src="art/canopy-branch-day.webp" alt="">
+      </div>
+      <img id="track-reflection" class="detail water-light" src="art/track-reflection.webp" alt="" width="470" height="361">
+      <img id="platform-reflection" class="detail water-light" src="art/platform-reflection.webp" alt="" width="834" height="253">
+      <img id="canopy-drips" class="detail" src="art/canopy-drips.webp" alt="" width="380" height="425">
+      <div class="detail-layer">
+        <img class="detail motion-layer" src="art/eave-runoff.webp" width="227" height="194" alt="" style="left:1286px;top:204px" data-flow="rain" data-cycle="3.9 0.7 1 18 0.64">
+        <img class="detail motion-layer" src="art/lamp-rain-mist.webp" width="244" height="240" alt="" style="left:1332px;top:185px" data-flow="litMist" data-cycle="1.15 0.2 18 -15 0.72">
+        <img class="detail motion-layer" src="art/platform-spray.webp" width="280" height="100" alt="" style="left:1261px;top:644px" data-flow="rain" data-cycle="1.25 2.2 22 -12 0.74">
+        <img class="detail motion-layer" src="art/track-spray.webp" width="172" height="104" alt="" style="left:753px;top:805px" data-flow="rain" data-cycle="1.6 3.4 15 -9 0.68">
+        <img class="detail motion-layer" src="art/platform-shimmer.webp" width="336" height="124" alt="" style="left:1282px;top:646px" data-flow="wet" data-cycle="1.84 0.4 12 5 0.82">
+        <img class="detail motion-layer" src="art/rail-shimmer.webp" width="182" height="138" alt="" style="left:773px;top:803px" data-flow="wet" data-cycle="1.77 2.1 7 5 0.78">
+      </div>
+      <img id="falling-leaf" class="detail" alt="" hidden>
+      <canvas id="ground" width="1672" height="941"></canvas>
+      <div id="sign" data-clock-style="analog">
+        <div class="clock-dial">
+          <div class="clock-markers"></div>
+          <i class="clock-hand hour"></i><i class="clock-hand minute"></i><i class="clock-pin"></i>
+        </div>
+        <div class="digital-clock-face">
+          <time id="clock"></time>
+          <time id="digital-date" class="clock-date" dir="auto"></time>
+        </div>
+        <time id="analog-date" class="clock-date" dir="auto">
+          <span class="calendar-title" lang="ja" dir="ltr">カレンダー</span>
+          <span id="calendar-weekday"></span>
+          <strong id="calendar-day"></strong>
+          <span id="calendar-month"></span>
+        </time>
+      </div>
+    </div>
+    <canvas id="rain" aria-hidden="true"></canvas>
+    <div id="branch" aria-hidden="true">
+      <img class="branch-wet" src="art/ginkgo.webp" alt="">
+      <img class="branch-dry" src="art/ginkgo-dry.webp" alt="">
+    </div>
+    </div>
+    <button id="open-settings" class="settings-ui-trigger dock" type="button" aria-controls="settings" aria-expanded="false" aria-label="Settings" data-settings-icon="gear"><span id="settings-text">Settings</span></button>
+  </div>
+  <div id="settings-layer" class="settings-ui-layer" hidden>
+    <button id="scrim" class="settings-ui-scrim" tabindex="-1" type="button" aria-label="Close settings"></button>
+    <section id="settings" class="settings-ui-dialog" data-theme="glass" role="dialog" aria-modal="true" aria-labelledby="dialog-title"
+             data-settings-link="https://github.com/RuhrDigitalStudio" data-settings-logo="ruhrdigitalstudio-mark.png">
+      <header class="settings-ui-header">
+        <div>
+          <div class="settings-ui-brand">Midnight Station</div>
+          <h1 id="dialog-title" data-settings-icon="settings"><span id="dialog-heading-text">Settings</span></h1>
+        </div>
+        <button id="close-settings" type="button" class="button secondary" data-settings-icon="close"><span id="close-text">Close</span></button>
+      </header>
+      <div class="settings-ui-body">
+        <nav id="sections" class="settings-ui-nav" role="tablist" aria-label="Settings"></nav>
+        <main class="settings-ui-panel" id="panel" role="tabpanel"></main>
+      </div>
+    </section>
+  </div>
+  <script src="settings-ui.js"></script>
+  <script src="locales.js"></script>
+  <script src="scenes.js"></script>
+  <script src="weather.js"></script>
+  <script src="coast.js"></script>
+  <script src="audio/coastal-rain-data.js"></script>
+  <script src="rain-audio.js"></script>
+  <script src="station.js"></script>
+</body>
+</html>
